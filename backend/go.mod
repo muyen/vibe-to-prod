@@ -3,7 +3,7 @@ module github.com/your-org/your-app
 go 1.24.0
 
 require (
-	github.com/labstack/echo/v4 v4.15.0
+	github.com/labstack/echo/v4 v4.15.1
 	github.com/stretchr/testify v1.11.1
 	go.uber.org/fx v1.23.0
 	go.uber.org/zap v1.27.0
